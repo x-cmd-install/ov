@@ -58,12 +58,12 @@ x install ov
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 16 | 0 | 0 | 0 | 20 |
-| last60d | 2026-09-29 | 1 | 29 | 1 | 0 | 1 | 34 |
-| 90d | 2026-08-30 | 1 | 54 | 1 | 1 | 1 | 74 |
-| last180d | 2026-06-01 | 2 | 119 | 4 | 4 | 3 | 174 |
-| 360d | 2025-12-03 | 9 | 246 | 4 | 10 | 5 | 343 |
-| last720d | 2024-12-08 | 21 | 451 | 4 | 33 | 13 | 1099 |
+| 30d | 2026-10-30 | 0 | 16 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 28 | 1 | 0 | 1 | 0 |
+| 90d | 2026-08-31 | 1 | 54 | 1 | 1 | 1 | 0 |
+| last180d | 2026-06-02 | 2 | 118 | 4 | 4 | 3 | 0 |
+| 360d | 2025-12-04 | 9 | 245 | 4 | 10 | 5 | 0 |
+| last720d | 2024-12-09 | 21 | 451 | 4 | 33 | 13 | 1099 |
 
 ## Release 资产
 
@@ -92,6 +92,17 @@ x install ov
 | [ov_0.55.0_windows_amd64.zip](https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_amd64.zip) | 7.2 MiB | `native/win/x64` |
 | [ov_0.55.0_windows_arm64.zip](https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_arm64.zip) | 6.5 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ov) 上共有 **41** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**19** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.55.0` | ✅ latest |
+| Fedora rawhide | `0.55.0` | ✅ latest |
+| Nix unstable | `0.55.0` | ✅ latest |
+| Void | `0.54.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 ov 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ov` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -101,4 +112,4 @@ ov 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T08:35:47Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T08:13:33Z._
