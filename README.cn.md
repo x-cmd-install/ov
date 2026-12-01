@@ -30,9 +30,9 @@ x install ov
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 1/10 approved changesets -- score normalized to 1
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/8 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (2/10) — badge detected: InProgress
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install ov
 ## 发布
 
 - **最新版本**: `v0.55.0` (2026-09-29)
-- **最近提交**: 2026-11-28
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 22 个
 
 ## 流行度
 
-- **Star**: 2,054 · **Fork**: 53 · **开放 issue**: 122 · **贡献者**: 24
+- **Star**: 2,055 · **Fork**: 53 · **开放 issue**: 122 · **贡献者**: 24
 
 ## 累计统计
 
-- **发布数**: 82 · **已合并 PR**: 1003 · **开放 PR**: 4 · **已关闭 issue**: 97 · **开放 issue**: 25 · **提交数**: 2865
+- **发布数**: 82 · **已合并 PR**: 1004 · **开放 PR**: 4 · **已关闭 issue**: 97 · **开放 issue**: 25 · **提交数**: 2867
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 16 | 0 | 0 | 0 | 19 |
-| last60d | 2026-10-01 | 0 | 28 | 1 | 0 | 1 | 31 |
-| 90d | 2026-09-01 | 1 | 54 | 1 | 1 | 1 | 71 |
-| last180d | 2026-06-03 | 2 | 117 | 4 | 4 | 3 | 154 |
-| 360d | 2025-12-05 | 9 | 243 | 4 | 10 | 5 | 333 |
-| last720d | 2024-12-10 | 21 | 450 | 4 | 33 | 13 | 1099 |
+| 30d | 2026-11-01 | 0 | 16 | 0 | 0 | 0 | 20 |
+| last60d | 2026-10-02 | 0 | 28 | 1 | 0 | 1 | 32 |
+| 90d | 2026-09-02 | 1 | 55 | 1 | 1 | 1 | 72 |
+| last180d | 2026-06-04 | 2 | 118 | 4 | 4 | 3 | 155 |
+| 360d | 2025-12-06 | 9 | 242 | 4 | 10 | 5 | 334 |
+| last720d | 2024-12-11 | 21 | 451 | 4 | 33 | 13 | 1100 |
 
 ## Release 资产
 
@@ -101,4 +101,4 @@ ov 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:59:32Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:07:47Z._

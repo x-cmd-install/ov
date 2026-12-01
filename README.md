@@ -30,9 +30,9 @@ Overall score: **4.5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 1/10 approved changesets -- score normalized to 1
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/8 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (2/10) — badge detected: InProgress
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.55.0` (2026-09-29)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 2,054 · **Forks**: 53 · **Open issues**: 122 · **Contributors**: 24
+- **Stars**: 2,055 · **Forks**: 53 · **Open issues**: 122 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 1003 · **Open PRs**: 4 · **Closed issues**: 97 · **Open issues**: 25 · **Commits**: 2865
+- **Releases**: 82 · **Merged PRs**: 1004 · **Open PRs**: 4 · **Closed issues**: 97 · **Open issues**: 25 · **Commits**: 2867
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 16 | 0 | 0 | 0 | 19 |
-| last60d | 2026-10-01 | 0 | 28 | 1 | 0 | 1 | 31 |
-| 90d | 2026-09-01 | 1 | 54 | 1 | 1 | 1 | 71 |
-| last180d | 2026-06-03 | 2 | 117 | 4 | 4 | 3 | 154 |
-| 360d | 2025-12-05 | 9 | 243 | 4 | 10 | 5 | 333 |
-| last720d | 2024-12-10 | 21 | 450 | 4 | 33 | 13 | 1099 |
+| 30d | 2026-11-01 | 0 | 16 | 0 | 0 | 0 | 20 |
+| last60d | 2026-10-02 | 0 | 28 | 1 | 0 | 1 | 32 |
+| 90d | 2026-09-02 | 1 | 55 | 1 | 1 | 1 | 72 |
+| last180d | 2026-06-04 | 2 | 118 | 4 | 4 | 3 | 155 |
+| 360d | 2025-12-06 | 9 | 242 | 4 | 10 | 5 | 334 |
+| last720d | 2024-12-11 | 21 | 451 | 4 | 33 | 13 | 1100 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:59:32Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:07:46Z._
