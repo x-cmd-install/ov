@@ -1,15 +1,14 @@
-- repo: pkgsrc_2026_2
-  srcname: textproc/ov
-  binname: ov
-  visiblename: textproc/ov
-  version: 0.53.0
-  origversion: 0.53.0nb1
+- repo: nix_stable_25_11
+  srcname: ov
+  visiblename: ov
+  version: 0.45.1
+  origversion: null
   status: outdated
   summary: Feature-rich terminal-based text viewer
   maintainers:
-    - schmonz@netbsd.org
-  categories:
-    - textproc
+    - farcaller@gmail.com
+  licenses:
+    - MIT
 - repo: aur
   srcname: ov
   binname: ov
@@ -109,23 +108,6 @@
   summary: Terminal pager (zsh completions)
   licenses:
     - MIT
-- repo: fedora_39
-  subrepo: updates
-  srcname: ov
-  binnames:
-    - ov
-    - golang-github-noborus-ov-devel
-    - ov-debuginfo
-    - ov-debugsource
-  visiblename: ov
-  version: 0.35.0
-  origversion: 0.35.0-2.fc39
-  status: outdated
-  summary: Feature-rich terminal-based text viewer
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: ov
@@ -138,23 +120,6 @@
   version: 0.35.0
   origversion: 0.35.0-2.fc40
   status: outdated
-  summary: Feature-rich terminal-based text viewer
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: ov
-  binnames:
-    - ov
-    - golang-github-noborus-ov-devel
-    - ov-debuginfo
-    - ov-debugsource
-  visiblename: ov
-  version: 0.36.0
-  origversion: 0.36.0-1.fc41
-  status: legacy
   summary: Feature-rich terminal-based text viewer
   licenses:
     - MIT
@@ -174,6 +139,23 @@
   summary: Feature-rich terminal-based text viewer
   licenses:
     - Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: ov
+  binnames:
+    - ov
+    - golang-github-noborus-ov-devel
+    - ov-debuginfo
+    - ov-debugsource
+  visiblename: ov
+  version: 0.36.0
+  origversion: 0.36.0-1.fc41
+  status: legacy
+  summary: Feature-rich terminal-based text viewer
+  licenses:
+    - MIT
   categories:
     - Unspecified
 - repo: fedora_42
@@ -210,22 +192,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: ov
-  binnames:
-    - ov
-    - ov-debuginfo
-    - ov-debugsource
-  visiblename: ov
-  version: 0.43.0
-  origversion: 0.43.0-1.fc43
-  status: legacy
-  summary: Feature-rich terminal-based text viewer
-  licenses:
-    - Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: ov
   binnames:
@@ -241,6 +207,22 @@
     - Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0
   categories:
     - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: ov
+  binnames:
+    - ov
+    - ov-debuginfo
+    - ov-debugsource
+  visiblename: ov
+  version: 0.43.0
+  origversion: 0.43.0-1.fc43
+  status: legacy
+  summary: Feature-rich terminal-based text viewer
+  licenses:
+    - Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
 - repo: fedora_44
   subrepo: release
   srcname: ov
@@ -251,7 +233,39 @@
   visiblename: ov
   version: 0.51.1
   origversion: 0.51.1-1.fc44
-  status: outdated
+  status: legacy
+  summary: Feature-rich terminal-based text viewer
+  licenses:
+    - Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: ov
+  binnames:
+    - ov
+    - ov-debuginfo
+    - ov-debugsource
+  visiblename: ov
+  version: 0.55.0
+  origversion: 0.55.0-1.fc44
+  status: newest
+  summary: Feature-rich terminal-based text viewer
+  licenses:
+    - Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: ov
+  binnames:
+    - ov
+    - ov-debuginfo
+    - ov-debugsource
+  visiblename: ov
+  version: 0.55.0
+  origversion: 0.55.0-1.fc45
+  status: newest
   summary: Feature-rich terminal-based text viewer
   licenses:
     - Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0
@@ -267,7 +281,7 @@
   visiblename: ov
   version: 0.54.0
   origversion: 0.54.0-2.fc45
-  status: outdated
+  status: legacy
   summary: Feature-rich terminal-based text viewer
   licenses:
     - Apache-2.0 AND BSD-3-Clause AND MIT AND MPL-2.0
@@ -467,17 +481,6 @@
     - figsoda@pm.me
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: ov
-  visiblename: ov
-  version: 0.45.1
-  origversion: null
-  status: outdated
-  summary: Feature-rich terminal-based text viewer
-  maintainers:
-    - farcaller@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: ov
   visiblename: ov
@@ -487,6 +490,17 @@
   summary: Feature-rich terminal-based text viewer
   maintainers:
     - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: ov
+  visiblename: ov
+  version: 0.55.0
+  origversion: null
+  status: newest
+  summary: Feature-rich terminal-based text viewer
+  maintainers:
+    - zvttt9db@anonaddy.me
   licenses:
     - MIT
 - repo: nix_unstable
@@ -500,6 +514,18 @@
     - zvttt9db@anonaddy.me
   licenses:
     - MIT
+- repo: pkgsrc_2026_2
+  srcname: textproc/ov
+  binname: ov
+  visiblename: textproc/ov
+  version: 0.53.0
+  origversion: 0.53.0nb1
+  status: outdated
+  summary: Feature-rich terminal-based text viewer
+  maintainers:
+    - schmonz@netbsd.org
+  categories:
+    - textproc
 - repo: pkgsrc_2026_3
   srcname: textproc/ov
   binname: ov
