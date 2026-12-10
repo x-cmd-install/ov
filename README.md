@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 19 | 0 | 0 | 0 | 20 |
-| last60d | 2026-10-10 | 0 | 29 | 1 | 0 | 1 | 32 |
-| 90d | 2026-09-10 | 1 | 56 | 1 | 0 | 1 | 71 |
-| last180d | 2026-06-12 | 2 | 113 | 3 | 4 | 3 | 145 |
-| 360d | 2025-12-14 | 5 | 246 | 4 | 10 | 5 | 334 |
-| last720d | 2024-12-19 | 21 | 454 | 4 | 33 | 13 | 1105 |
+| 30d | 2026-11-10 | 0 | 19 | 0 | 0 | 0 | 20 |
+| last60d | 2026-10-11 | 0 | 29 | 1 | 0 | 1 | 32 |
+| 90d | 2026-09-11 | 1 | 53 | 1 | 0 | 1 | 71 |
+| last180d | 2026-06-13 | 2 | 113 | 3 | 4 | 3 | 145 |
+| 360d | 2025-12-15 | 5 | 243 | 4 | 10 | 5 | 334 |
+| last720d | 2024-12-20 | 21 | 453 | 4 | 33 | 13 | 1105 |
 
 ## Release assets
 
@@ -92,17 +92,6 @@ Lowest-scoring checks:
 | [ov_0.55.0_windows_amd64.zip](https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_amd64.zip) | 7.2 MiB | `native/win/x64` |
 | [ov_0.55.0_windows_arm64.zip](https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_arm64.zip) | 6.5 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **43** distros on [repology.org](https://repology.org/project/ov). **18** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.55.0` | ✅ latest |
-| Fedora rawhide | `0.55.0` | ✅ latest |
-| Nix unstable | `0.55.0` | ✅ latest |
-| Void | `0.55.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ov` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -112,4 +101,4 @@ Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:07:32Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:52:01Z._
