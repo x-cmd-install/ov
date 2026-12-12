@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.55.0` (2026-09-29)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-12
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 2,059 · **Forks**: 55 · **Open issues**: 122 · **Contributors**: 26
+- **Stars**: 2,059 · **Forks**: 56 · **Open issues**: 122 · **Contributors**: 26
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 1010 · **Open PRs**: 5 · **Closed issues**: 97 · **Open issues**: 25 · **Commits**: 2879
+- **Releases**: 82 · **Merged PRs**: 1011 · **Open PRs**: 5 · **Closed issues**: 97 · **Open issues**: 25 · **Commits**: 2881
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 18 | 1 | 0 | 0 | 20 |
-| last60d | 2026-10-12 | 0 | 28 | 2 | 0 | 1 | 32 |
-| 90d | 2026-09-12 | 1 | 53 | 2 | 0 | 1 | 71 |
-| last180d | 2026-06-14 | 2 | 112 | 4 | 4 | 3 | 145 |
-| 360d | 2025-12-16 | 5 | 241 | 5 | 10 | 5 | 334 |
-| last720d | 2024-12-21 | 21 | 453 | 5 | 33 | 13 | 1103 |
+| 30d | 2026-11-12 | 0 | 19 | 1 | 0 | 0 | 21 |
+| last60d | 2026-10-13 | 0 | 29 | 2 | 0 | 1 | 33 |
+| 90d | 2026-09-13 | 1 | 53 | 2 | 0 | 1 | 72 |
+| last180d | 2026-06-15 | 2 | 111 | 4 | 4 | 3 | 146 |
+| 360d | 2025-12-17 | 5 | 242 | 5 | 10 | 5 | 335 |
+| last720d | 2024-12-22 | 21 | 454 | 5 | 33 | 13 | 1105 |
 
 ## Release assets
 
@@ -92,6 +92,17 @@ Lowest-scoring checks:
 | [ov_0.55.0_windows_amd64.zip](https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_amd64.zip) | 7.2 MiB | `native/win/x64` |
 | [ov_0.55.0_windows_arm64.zip](https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_arm64.zip) | 6.5 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **43** distros on [repology.org](https://repology.org/project/ov). **18** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.55.0` | ✅ latest |
+| Fedora rawhide | `0.55.0` | ✅ latest |
+| Nix unstable | `0.55.0` | ✅ latest |
+| Void | `0.55.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ov` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +112,4 @@ Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:45:46Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:24:04Z._
