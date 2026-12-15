@@ -14,11 +14,11 @@ x install ov
 
 ## Code insight
 
-Total: **35,037** lines of code across **127** files in the top 5 languages.
+Total: **35,061** lines of code across **127** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 34,324 | 2,469 | 2,720 | 121 |
+| Go | 34,348 | 2,469 | 2,723 | 121 |
 | Yaml | 673 | 140 | 18 | 3 |
 | Makefile | 21 | 0 | 10 | 1 |
 | Svg | 16 | 9 | 3 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.55.0` (2026-09-29)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 2,059 · **Forks**: 57 · **Open issues**: 122 · **Contributors**: 27
+- **Stars**: 2,059 · **Forks**: 57 · **Open issues**: 124 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 1012 · **Open PRs**: 5 · **Closed issues**: 97 · **Open issues**: 25 · **Commits**: 2883
+- **Releases**: 82 · **Merged PRs**: 1015 · **Open PRs**: 7 · **Closed issues**: 97 · **Open issues**: 27 · **Commits**: 2889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 17 | 1 | 0 | 0 | 16 |
-| last60d | 2026-10-15 | 0 | 30 | 2 | 0 | 1 | 31 |
-| 90d | 2026-09-15 | 1 | 53 | 2 | 0 | 1 | 68 |
-| last180d | 2026-06-17 | 2 | 109 | 4 | 4 | 3 | 142 |
-| 360d | 2025-12-19 | 5 | 243 | 5 | 10 | 5 | 334 |
-| last720d | 2024-12-24 | 21 | 453 | 5 | 33 | 13 | 1103 |
+| 30d | 2026-11-15 | 0 | 20 | 3 | 0 | 2 | 19 |
+| last60d | 2026-10-16 | 0 | 32 | 4 | 0 | 2 | 34 |
+| 90d | 2026-09-16 | 1 | 56 | 4 | 0 | 3 | 71 |
+| last180d | 2026-06-18 | 2 | 112 | 6 | 4 | 5 | 145 |
+| 360d | 2025-12-20 | 5 | 246 | 7 | 10 | 7 | 337 |
+| last720d | 2024-12-25 | 21 | 455 | 7 | 33 | 15 | 1108 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:59:42Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:46:14Z._
