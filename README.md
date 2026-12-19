@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 20 | 1 | 0 | 2 | 25 |
-| last60d | 2026-10-19 | 0 | 32 | 2 | 0 | 2 | 40 |
-| 90d | 2026-09-19 | 1 | 55 | 2 | 0 | 3 | 77 |
-| last180d | 2026-06-21 | 2 | 114 | 3 | 4 | 5 | 151 |
-| 360d | 2025-12-23 | 5 | 246 | 5 | 10 | 7 | 343 |
-| last720d | 2024-12-28 | 21 | 456 | 5 | 33 | 15 | 1112 |
+| 30d | 2026-11-19 | 0 | 20 | 1 | 0 | 2 | 25 |
+| last60d | 2026-10-20 | 0 | 32 | 2 | 0 | 2 | 40 |
+| 90d | 2026-09-20 | 1 | 55 | 2 | 0 | 3 | 77 |
+| last180d | 2026-06-22 | 2 | 113 | 3 | 4 | 5 | 151 |
+| 360d | 2025-12-24 | 5 | 246 | 5 | 10 | 7 | 343 |
+| last720d | 2024-12-29 | 21 | 454 | 5 | 33 | 15 | 1110 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:07:09Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:03:16Z._
