@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.55.0` (2026-09-29)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-27
 - **Assets in release**: 22
 
 ## Popularity
 
-- **Stars**: 2,065 · **Forks**: 60 · **Open issues**: 124 · **Contributors**: 28
+- **Stars**: 2,065 · **Forks**: 61 · **Open issues**: 124 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 1021 · **Open PRs**: 5 · **Closed issues**: 97 · **Open issues**: 27 · **Commits**: 2906
+- **Releases**: 82 · **Merged PRs**: 1022 · **Open PRs**: 5 · **Closed issues**: 97 · **Open issues**: 27 · **Commits**: 2908
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 19 | 1 | 0 | 2 | 20 |
-| last60d | 2026-10-28 | 0 | 34 | 1 | 0 | 2 | 42 |
-| 90d | 2026-09-28 | 1 | 47 | 2 | 0 | 3 | 55 |
-| last180d | 2026-06-30 | 2 | 111 | 3 | 4 | 5 | 142 |
-| 360d | 2026-01-01 | 5 | 247 | 5 | 10 | 7 | 345 |
-| last720d | 2025-01-06 | 21 | 456 | 5 | 33 | 15 | 1106 |
+| 30d | 2026-11-28 | 0 | 19 | 1 | 0 | 2 | 21 |
+| last60d | 2026-10-29 | 0 | 35 | 1 | 0 | 2 | 43 |
+| 90d | 2026-09-29 | 1 | 48 | 2 | 0 | 3 | 56 |
+| last180d | 2026-07-01 | 2 | 110 | 3 | 4 | 5 | 143 |
+| 360d | 2026-01-02 | 5 | 248 | 5 | 10 | 7 | 346 |
+| last720d | 2025-01-07 | 21 | 457 | 5 | 33 | 15 | 1108 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:38:30Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:32Z._
