@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,065 · **Forks**: 62 · **Open issues**: 124 · **Contributors**: 28
+- **Stars**: 2,066 · **Forks**: 62 · **Open issues**: 124 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 19 | 1 | 0 | 2 | 23 |
-| last60d | 2026-11-01 | 0 | 36 | 1 | 0 | 2 | 45 |
-| 90d | 2026-10-02 | 0 | 48 | 2 | 0 | 3 | 58 |
-| last180d | 2026-07-04 | 2 | 109 | 3 | 4 | 5 | 145 |
-| 360d | 2026-01-05 | 5 | 250 | 5 | 10 | 7 | 348 |
-| last720d | 2025-01-10 | 21 | 458 | 5 | 33 | 15 | 1111 |
+| 30d | 2026-12-02 | 0 | 18 | 1 | 0 | 2 | 23 |
+| last60d | 2026-11-02 | 0 | 36 | 1 | 0 | 2 | 45 |
+| 90d | 2026-10-03 | 0 | 48 | 2 | 0 | 3 | 58 |
+| last180d | 2026-07-05 | 2 | 108 | 3 | 4 | 5 | 145 |
+| 360d | 2026-01-06 | 5 | 250 | 5 | 10 | 7 | 348 |
+| last720d | 2025-01-11 | 21 | 458 | 5 | 33 | 15 | 1107 |
 
 ## Release assets
 
@@ -92,17 +92,6 @@ Lowest-scoring checks:
 | [ov_0.55.0_windows_amd64.zip](https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_amd64.zip) | 7.2 MiB | `native/win/x64` |
 | [ov_0.55.0_windows_arm64.zip](https://github.com/noborus/ov/releases/download/v0.55.0/ov_0.55.0_windows_arm64.zip) | 6.5 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **46** distros on [repology.org](https://repology.org/project/ov). **20** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.55.0` | ✅ latest |
-| Fedora rawhide | `0.55.0` | ✅ latest |
-| Nix unstable | `0.55.0` | ✅ latest |
-| Void | `0.55.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ov` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -112,4 +101,4 @@ Install metadata for ov lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:21:42Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:38:41Z._
